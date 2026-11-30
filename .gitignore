@@ -1,0 +1,32 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# 虚拟环境与密钥
+venv/
+.venv/
+env/
+.env
+*.local
+
+# 原始数据与大文件
+data/
+*.csv
+*.tsv
+*.parquet
+*.pkl
+*.pickle
+*.feather
+*.h5
+
+# 编辑器与系统文件
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 若以后要提交少量样例数据，改用下面三行替代上面的 data/ 和 *.csv：
+# data/*
+# !data/sample/
+# !data/sample/*.csv
